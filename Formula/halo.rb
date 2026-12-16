@@ -5,21 +5,21 @@
 class Halo < Formula
   desc "Control plane for AI coding CLIs (Claude Code, Codex, Gemini)"
   homepage "https://dshakes.github.io/halos"
-  version "0.6.1"
+  version "0.7.0"
   license "Apache-2.0"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/dshakes/halos/releases/download/v0.6.1/halo_0.6.1_darwin_amd64.tar.gz"
-      sha256 "38304ed1e3b969f5fbec5d78145968d2498c0ef1f9604bd2dfada15b42c32408"
+      url "https://github.com/dshakes/halos/releases/download/v0.7.0/halo_0.7.0_darwin_amd64.tar.gz"
+      sha256 "dd835e25795e118acbe55b2c76e0384cba37c0763a4c3121bff6ab08f99d0d6b"
 
       define_method(:install) do
         bin.install "halo"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/dshakes/halos/releases/download/v0.6.1/halo_0.6.1_darwin_arm64.tar.gz"
-      sha256 "3580b0637db6bfb66b62e265cd643c5ad2f204ce79d1e2ad19fbc3f272e4207c"
+      url "https://github.com/dshakes/halos/releases/download/v0.7.0/halo_0.7.0_darwin_arm64.tar.gz"
+      sha256 "7fbf82bbc69452eeccaf4a06afa1ad4b1fc89d65907cedc1c99fb619a4c2d7f6"
 
       define_method(:install) do
         bin.install "halo"
@@ -29,15 +29,15 @@ class Halo < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/dshakes/halos/releases/download/v0.6.1/halo_0.6.1_linux_amd64.tar.gz"
-      sha256 "5aef7506b08e3cf63380e65936edf1bc7f57ec34067724bf32507e743763b516"
+      url "https://github.com/dshakes/halos/releases/download/v0.7.0/halo_0.7.0_linux_amd64.tar.gz"
+      sha256 "bef90777ad041c7fc28fb967c9a7a5040a3b84456d6545b4cb70f77663365fb3"
       define_method(:install) do
         bin.install "halo"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/dshakes/halos/releases/download/v0.6.1/halo_0.6.1_linux_arm64.tar.gz"
-      sha256 "19e59811264b5fd99340fa302efbe8863d078cb2aee1c0237c4fcde77c1f9a77"
+      url "https://github.com/dshakes/halos/releases/download/v0.7.0/halo_0.7.0_linux_arm64.tar.gz"
+      sha256 "16d97f3280e79bc2e6f61c1a52a7a08a7398bdffa92bf1f595483f8c20ee67e0"
       define_method(:install) do
         bin.install "halo"
       end
