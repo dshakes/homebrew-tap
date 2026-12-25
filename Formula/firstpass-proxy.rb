@@ -1,25 +1,25 @@
 class FirstpassProxy < Formula
   desc "Drop-in, Anthropic-compatible LLM proxy that routes each request to the cheapest model that provably passes a quality gate, escalates on failure, and records a tamper-evident audit trace."
   homepage "https://dshakes.github.io/firstpass"
-  version "0.12.0"
+  version "0.13.0"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/dshakes/firstpass/releases/download/v0.12.0/firstpass-proxy-aarch64-apple-darwin.tar.xz"
-      sha256 "169c4b9200542573cc8dcf9c317f23abdc7b0ff7ff5ff64f20c7daf1afa1a1e0"
+      url "https://github.com/dshakes/firstpass/releases/download/v0.13.0/firstpass-proxy-aarch64-apple-darwin.tar.xz"
+      sha256 "8416a27ff39eb11415b62871f7d49f7ed9cf83919eb99b255f55659a8a73afb8"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/dshakes/firstpass/releases/download/v0.12.0/firstpass-proxy-x86_64-apple-darwin.tar.xz"
-      sha256 "c225a64fabad2d9c82e5242c3844ffb4ca8d2a316d77db37a387f93340aa159c"
+      url "https://github.com/dshakes/firstpass/releases/download/v0.13.0/firstpass-proxy-x86_64-apple-darwin.tar.xz"
+      sha256 "dd98a65d3e479f9a039747338d30e4b8f52459d0aada3828ee66207bbec4c693"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/dshakes/firstpass/releases/download/v0.12.0/firstpass-proxy-aarch64-unknown-linux-gnu.tar.xz"
-      sha256 "95e3e125cd9b188aaaa340048a58424b23e7b51a4f5f2cd9692d535095619758"
+      url "https://github.com/dshakes/firstpass/releases/download/v0.13.0/firstpass-proxy-aarch64-unknown-linux-gnu.tar.xz"
+      sha256 "7bd39f4af411f2b86760d88ea1f474a75779ad8be71d9db98fc26db91c997c98"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/dshakes/firstpass/releases/download/v0.12.0/firstpass-proxy-x86_64-unknown-linux-gnu.tar.xz"
-      sha256 "43d8a4faff9f11a974d446c0bfe862c86195127355482e213452df07384058ef"
+      url "https://github.com/dshakes/firstpass/releases/download/v0.13.0/firstpass-proxy-x86_64-unknown-linux-gnu.tar.xz"
+      sha256 "f69973ec8523c70601e63b1ba499752181c95cf120283fba7f3c8c9b9243ea80"
     end
   end
   license "Apache-2.0"
